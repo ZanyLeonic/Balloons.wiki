@@ -1,4 +1,4 @@
-**Other Links**
+**Links**
 
 <a href="http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2497932">Minecraft Forum post</a>
 
