@@ -30,10 +30,37 @@ Crafting Balloons, require all the items in this mod. They can be crafted using 
 
 **Rubber Balls**
 
-Rubber balls are needed to craft vital parts like, the rubber nozzle, rubber sheet and the Balloon itself. You get two Rubber balls per piece of rubber.
+Rubber balls are needed to craft vital parts like, the rubber nozzle, rubber sheets and the Balloon itself. You get two Rubber balls per piece of rubber.
 
 ![Rubber Balls recipes](http://i.imgur.com/io4nhGy.png)
 
 **Rubber sheet**
 
-Rubber sheets are another v
+Rubber sheets are another vital part to craft the rubber nozzle and Balloon. You can easily make this, by putting the rubber balls back into the furnace.
+
+![Rubber sheet recipes](http://i.imgur.com/ZTqYWWG.png)
+
+<a name="IC2"><h1>IC2 recipes</h1></a>
+
+_These features aren't yet released in version 0.1, but it is coming in version 0.2 so sit tight!_
+
+_Note: These recipes maybe changed._
+
+**IC2 rubber to Balloons rubber**
+
+With the new IC2 intergration, you can convert IC2 rubber to Balloons mod rubber! It's simple,_but it might not make sense_, you put the IC2 rubber into a macerator and you get two of this mods rubber.
+
+![Rubber to rubber](http://i.imgur.com/FurBq7Q.png)
+
+**Rubber to Rubber sheets using a compressor**
+
+You can put IC2 rubber or Balloons rubber to a compressor and you can get a rubber sheet! This does not get rid of the old way to make rubber sheets, this is made for ease.
+
+![Rubber to sheet](http://i.imgur.com/b7cnwYR.png) ![Rubber to rubber sheet!](http://i.imgur.com/AMLK8J9.png)
+
+**Rubber sheet to rubber ball**
+
+Using the compressor, you can put in three rubber sheets into it and you get a rubber ball.
+
+![Compressed even more yaow!](http://i.imgur.com/2hWIfJr.png)
+
