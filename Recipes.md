@@ -42,10 +42,6 @@ Rubber sheets are another vital part to craft the rubber nozzle and Balloon. You
 
 <a name="IC2"><h1>IC2 recipes</h1></a>
 
-_These features aren't yet released in version 0.1, but it is coming in version 0.2 so sit tight!_
-
-_Note: These recipes maybe changed._
-
 **IC2 rubber to Balloons rubber**
 
 With the new IC2 intergration, you can convert IC2 rubber to Balloons mod rubber! It's simple,_but it might not make sense_, you put the IC2 rubber into a macerator and you get two of this mods rubber.
@@ -63,4 +59,10 @@ You can put IC2 rubber or Balloons rubber to a compressor and you can get a rubb
 Using the compressor, you can put in three rubber sheets into it and you get a rubber ball.
 
 ![Compressed even more yaow!](http://i.imgur.com/2hWIfJr.png)
+
+**Balloon rubber to IC2 rubber**
+
+Using the compressor, convert back the Balloon rubber to the one rubber you had before.
+
+![Recompressed](http://i.imgur.com/Z9chOWq.png)
 
